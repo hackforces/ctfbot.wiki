@@ -1,1 +1,1 @@
-Welcome to the ctfbot wiki!
+МЕНАД, ГДЕ РАЗБОР?
